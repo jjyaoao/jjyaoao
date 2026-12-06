@@ -5,7 +5,7 @@
   </picture>
 </div>
 
-## 开源作品 · Open Source
+## Open Source
 
 把「从零构建智能体」与「理解背后的系统设计」连接起来。**Hello-Agents 与续作 How-Agentic** 串起从构建到设计的学习主线，**HelloAgents** 提供配套开发框架，**Agent Learning Hub** 与 **Handy Multi-Agent** 分别补充学习导航和多智能体实践。
 
@@ -49,13 +49,13 @@
   </tr>
 </table>
 
-## 最近在关注 · Currently
+## Currently
 
 - 完善 **How-Agentic** 中英文学习手册、配套实验与社区内容共创，让读者能配合 AI 工具边学边做。
 - 持续迭代轻量化 **HelloAgents** 框架，打磨工具执行、上下文组织、长期记忆与多智能体协作体验。
 - 和 Datawhale 社区伙伴一起共建开源智能体学习生态。非常欢迎大家一起交流、勘误与共创，随时可以通过 <a href="mailto:jjyaoao@126.com"><img height="20" align="absmiddle" src="https://img.shields.io/badge/Email-jjyaoao%40126.com-2563EB?style=flat&logo=maildotru&logoColor=white" alt="Email: jjyaoao@126.com"></a> 或 <a href="https://www.xiaohongshu.com/user/profile/67b9cc34000000000e013517"><img height="20" align="absmiddle" src="https://img.shields.io/badge/RedNote-FF2442?style=flat&logo=xiaohongshu&logoColor=white" alt="小红书"></a> 联系我。 <img height="20" align="absmiddle" src="https://visitor-badge.laobi.icu/badge?page_id=jjyaoao.jjyaoao&left_color=%23555555&right_color=%230D9488" alt="Visitors">
 
-## GitHub 活跃与榜单 · Activity
+## Activity
 
 <table width="100%">
   <tr>
