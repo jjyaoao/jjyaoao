@@ -59,13 +59,13 @@
 
 <table width="100%">
   <tr>
-    <td width="55%" align="center" valign="middle">
+    <td width="550" align="center" valign="middle">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
         <img src="profile/stats-light.svg" alt="jjyaoao 的 GitHub 活跃统计" width="360">
       </picture>
     </td>
-    <td width="45%" align="center" valign="middle">
+    <td width="450" align="center" valign="middle">
       <p><strong>GitHub Trending Developer</strong></p>
       <p>
         <a href="https://trendshift.io/developers/13200?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-13200"><img src="https://trendshift.io/api/badge/developers/13200" alt="jjyaoao | GitHub Trending record on Trendshift" width="240" height="53"></a>
