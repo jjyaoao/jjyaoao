@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
-          options: username=jjyaoao&show_icons=true&hide=stars&hide_rank=true&theme=tokyonight&hide_border=true&custom_title=GitHub%20Activity
+          options: username=jjyaoao&show_icons=true&hide=stars&hide_rank=true&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=58a6ff&custom_title=GitHub%20Activity
           path: profile/stats-dark.svg
           core_version: '2.3.1'
           fail_on_error: 'true'
@@ -37,7 +37,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
-          options: username=jjyaoao&show_icons=true&hide=stars&hide_rank=true&theme=default&hide_border=true&custom_title=GitHub%20Activity
+          options: username=jjyaoao&show_icons=true&hide=stars&hide_rank=true&hide_border=true&bg_color=00000000&title_color=0f172a&text_color=334155&icon_color=2563eb&custom_title=GitHub%20Activity
           path: profile/stats-light.svg
           core_version: '2.3.1'
           fail_on_error: 'true'
